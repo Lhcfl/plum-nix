@@ -3,11 +3,11 @@
     "plum": {
       "flake": false,
       "locked": {
-        "lastModified": 1778239174,
-        "narHash": "sha256-o16OYMjYrLhoo0H9hw7s/VnXAs+vS0OIY29T1v96WDE=",
+        "lastModified": 1797441606,
+        "narHash": "sha256-Sn/Gp48WO14pvsNdAU0g65dymKvaHV/iS6aOBf3SdBw=",
         "owner": "rime",
         "repo": "plum",
-        "rev": "b1be1969f914cc005add4090631b855db00c2591",
+        "rev": "29c04710406b1bb6be0c7c49ac19fbcc0dbbdbc2",
         "type": "github"
       },
       "original": {
@@ -19,11 +19,11 @@
     "rime-emoji": {
       "flake": false,
       "locked": {
-        "lastModified": 1791395966,
-        "narHash": "sha256-fS9Or4/I8c0N7GFM5JH7p/ficU8+XXUIGnu3d5i9vAI=",
+        "lastModified": 1797431657,
+        "narHash": "sha256-/ke96ClHLcEg8O1Lu8d25f69X1OOHwCbXaGlnkstR2A=",
         "owner": "rime",
         "repo": "rime-emoji",
-        "rev": "39d232996de79a95d7bf4b5e8533feed5326b075",
+        "rev": "afd6d297cd2c75feb5c389d79ea9768a2b22295b",
         "type": "github"
       },
       "original": {
@@ -35,11 +35,11 @@
     "rime-essay": {
       "flake": false,
       "locked": {
-        "lastModified": 1790160623,
-        "narHash": "sha256-K98ezXSFQYxcEUZ2EzTZwdA+JljAgrsGax4Wth73F80=",
+        "lastModified": 1797435226,
+        "narHash": "sha256-iHMLFO3JbrenfZo0VYe072Vq00tJsCmM4HJrjRSyalA=",
         "owner": "rime",
         "repo": "rime-essay",
-        "rev": "054920de4f54c9e5994276a96a4fc2a35cb51aa3",
+        "rev": "231c194e114d0cdd33cb8efb436d31faac55b8bc",
         "type": "github"
       },
       "original": {
@@ -51,11 +51,11 @@
     "rime-luna-pinyin": {
       "flake": false,
       "locked": {
-        "lastModified": 1783832515,
-        "narHash": "sha256-yXkF2f980Z0OMb39QQHknqodzIj3SyW23NVo+1C2p/s=",
+        "lastModified": 1797419604,
+        "narHash": "sha256-cStwFs1VbWlFiaoEqHDJciPTL2Chq7PhAr39wFyOEq0=",
         "owner": "rime",
         "repo": "rime-luna-pinyin",
-        "rev": "56b934b099dfbeab842320f13aa8b461a6ab3e42",
+        "rev": "f37b542c8cc41e79682e5e3040154ce6e3f17ff8",
         "type": "github"
       },
       "original": {
@@ -67,11 +67,11 @@
     "rime-prelude": {
       "flake": false,
       "locked": {
-        "lastModified": 1778321827,
-        "narHash": "sha256-roHPpaAbsnQgnz6kupMz/kHFQWwshRYojNsdS5iFApI=",
+        "lastModified": 1797434583,
+        "narHash": "sha256-IupZSo8oo/Gp2xJ5yLH4THRv2CaeC2xL/HLnslqKXFc=",
         "owner": "rime",
         "repo": "rime-prelude",
-        "rev": "082425ea0684bca36474415d4a0e8db9b016487e",
+        "rev": "f84155789a78912f7b7dada7549618a7146345b7",
         "type": "github"
       },
       "original": {
