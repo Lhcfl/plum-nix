@@ -22,7 +22,6 @@
     home-manager.inputs.nixpkgs.follows = "nixpkgs";
 
     plum-nix.url = "github:Lhcfl/plum-nix";
-    plum-nix.inputs.nixpkgs.follows = "nixpkgs";
   };
 
   outputs =

@@ -1,12 +1,4 @@
 {
-  rime-prelude,
-  rime-luna-pinyin,
-  rime-essay,
-  rime-emoji,
-  plum,
-  ...
-}:
-{
   pkgs,
   lib,
   config,
@@ -14,6 +6,15 @@
   ...
 }:
 let
+  sources = pkgs.callPackage ./packages/packages.nix { };
+  inherit (sources)
+    rime-prelude
+    rime-luna-pinyin
+    rime-essay
+    rime-emoji
+    plum
+    ;
+
   yaml = pkgs.formats.yaml { };
 
   get-rime-dir = {
