@@ -1,4 +1,4 @@
-result
+result*
 build
 # Devenv
 .devenv*
@@ -10,3 +10,5 @@ devenv.local.yaml
 
 # pre-commit
 .pre-commit-config.yaml
+
+.pi
